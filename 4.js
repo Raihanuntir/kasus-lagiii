@@ -1,4 +1,5 @@
 target = 20000
+kalori = [1200,5000,1800,2000,10000]
 function asupankalori(kalori,target){
     totalkalori = 0
     for(i = 0; i<kalori.length;i++){
@@ -12,4 +13,4 @@ function asupankalori(kalori,target){
         console.log(`target kalori sebanayak ${target} Kal, kalori kamu hari ini ${totalkalori}, perbanyak makan`)
     }
 }
-asupankalori([1200,5000,1800,2000,10000], target)
+asupankalori(kalori, target)

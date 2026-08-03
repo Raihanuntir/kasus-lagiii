@@ -8,7 +8,7 @@ function total(biaya){
     if(nominal >= 15000){
         console.log(`total biaya adalah ${nominal}`)
         console.log(`Tapi Dapat diskon 15%!
-maka jadi ${nominal * 0.15}`)
+maka jadi ${nominal - (nominal * 0.15)}`)
     }else{
         console.log(`total biaya adalah ${nominal}`)
     }
